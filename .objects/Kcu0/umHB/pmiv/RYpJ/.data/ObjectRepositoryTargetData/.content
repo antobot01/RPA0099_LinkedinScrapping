@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="T5fvATTrbEK50t_THrp_nQ" Reference="fZlih3Zxdk27-SOCI9ByXQ/RYpJr_DYMU6nh4knK8UoNA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/in/jose-elias-navarro/details/skills" DesignTimeRectangle="697, 327, 222, 28" ElementType="Button" ElementVisibilityArgument="Visible" FuzzySelectorArgument="&lt;webctrl aaname='(Herramientas y tecnologías|Tools &amp;amp; Technologies)' matching:aaname='regex' parentid='workspace' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='BUTTON' /&gt;" Guid="fd212f62-82bd-421b-94a7-6f78a818e519" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*| LinkedIn' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="bc17d1f5649d071418f4161d96da2cdd.jpg" xmlns="">0cY4eSMAgQ0edcYJIPzjiNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "H2 - No results",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Q8O6QHvFkUinpSOxyrAUxQ",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/Q8O6QHvFkUinpSOxyrAUxQ",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/T1LzhZ1_a0K5uSEreKz0bQ",
+  "Created": "2026-05-31T21:28:40.9901141Z",
+  "Updated": "2026-05-31T21:29:29.1321511Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

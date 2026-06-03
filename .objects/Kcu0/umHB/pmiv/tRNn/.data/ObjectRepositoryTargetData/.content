@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="L8dTK0kt8EaFNarErY3sVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/in/juanrallo/details/skills" DesignTimeRectangle="665, 359, 256, 256" ElementType="Icon" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='empty-room-large' tag='svg' parentid='workspace' aria-role='img' role='element' /&gt;" Guid="926ffc7d-070a-4b90-ae26-3e8482669811" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | LinkedIn' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="3d46f9b6e1fefe1371adebda590d9265.jpg" xmlns="">06M40j0QcGkK48yksD0MVjQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

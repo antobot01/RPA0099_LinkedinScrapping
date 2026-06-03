@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4Yop49bKS0CV4ZVon5xX-A" Reference="fZlih3Zxdk27-SOCI9ByXQ/Q8O6QHvFkUinpSOxyrAUxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/search/results/people" DesignTimeRectangle="642, 455, 301, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='H2' aaname='No se han encontrado resultados' /&gt;" Guid="7d0ce5c6-c0fb-4fd7-ac1f-5459cd6e615d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]">
+      <imageRef attrName="InformativeScreenshot" originalValue="7b83fdae2a347a0a3f0bb0a50477b5ed.jpg" xmlns="">0WcRKLnfkZkOTe6Evcvlv-w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

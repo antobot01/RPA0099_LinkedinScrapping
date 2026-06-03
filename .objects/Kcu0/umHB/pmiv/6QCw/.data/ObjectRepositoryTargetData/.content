@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eYopkK7L4Ee1I_YbOIF7oA" Reference="fZlih3Zxdk27-SOCI9ByXQ/6QCwa2nlAk-qYCmRDGw_EQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/in/jose-elias-navarro/details/skills" DesignTimeRectangle="153, 363, 792, 337" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' componentkey='com.linkedin.sdui.profile.card.ref*SkillDetails'  /&gt;&lt;webctrl parentid='workspace' tag='DIV' data-component-type='LazyColumn' /&gt;" Guid="23461061-fccc-47dc-ad0d-d6120f23452d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]">
+      <imageRef attrName="InformativeScreenshot" originalValue="498b362b779f506223ba0ca23febaeb0.jpg" xmlns="">0_E6gtSSqokGM0_FOVPTCxg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

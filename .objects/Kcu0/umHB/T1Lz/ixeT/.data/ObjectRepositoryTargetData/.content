@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eARoCyAdaUeZipSkisScuQ" Reference="fZlih3Zxdk27-SOCI9ByXQ/ixeT2gnJI0m8yh6w8XTdKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/search/results/people" DesignTimeRectangle="470, 274, 216, 21" ElementType="Text" ElementVisibilityArgument="Visible" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aria-role='list' tag='DIV' /&gt;&lt;webctrl aria-role='listitem' tag='DIV' role='element' /&gt;&lt;webctrl aaname='{0}' matching:aaname='fuzzy' fuzzylevel:aaname='0.35' parentid='workspace' tag='A' /&gt;&quot;, nameToSearch)]" Guid="7dbdbb8d-b6e9-469f-bcee-48e54651b60e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="413f70a9eea4ab6b2b40fc152a012354.jpg" xmlns="">0_e66-6dRn0ugtZjCu3oPRw</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="miguel ángel durán garcía" Name="nameToSearch" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

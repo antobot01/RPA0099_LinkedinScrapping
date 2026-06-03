@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Keyboard Shortcuts",
+  "Type": "Element",
+  "Id": "rRnl34aldEmXk9-urpHssw",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/rRnl34aldEmXk9-urpHssw",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/pmivKUCTX0CmbHJfPuQw2A",
+  "Created": "2026-05-29T18:08:35.8633389Z",
+  "Updated": "2026-05-29T18:08:35.8633389Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

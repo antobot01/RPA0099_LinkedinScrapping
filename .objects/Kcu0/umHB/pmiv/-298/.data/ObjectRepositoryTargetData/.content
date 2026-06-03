@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iaeuTqwPcUeyyj16s9altA" Reference="fZlih3Zxdk27-SOCI9ByXQ/-2989zRoY0uL0SMmAPvDZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="linkedin.com/in/braismoure/details/skills" DesignTimeRectangle="421, 383, 60, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='workspace' tag='BUTTON' aaname='(All|Todo)' matching:aaname='regex' /&gt;" Guid="caa8bb25-9ee9-47c9-9252-8434da65a5a7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | LinkedIn' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="5a53c4194c0482898e5572942d7e31d9.jpg" xmlns="">0jFpdATgbIkCzSg_6HzPByA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

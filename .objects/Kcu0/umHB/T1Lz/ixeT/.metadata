@@ -1,0 +1,16 @@
+﻿{
+  "Name": "A - Person Name",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "ixeT2gnJI0m8yh6w8XTdKg",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/ixeT2gnJI0m8yh6w8XTdKg",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/T1LzhZ1_a0K5uSEreKz0bQ",
+  "Created": "2026-05-31T21:34:51.8437399Z",
+  "Updated": "2026-05-31T22:41:55.0438644Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Img - Empty Skills",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "tRNnv-Pu_Eq0ddA_VaQcvQ",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/tRNnv-Pu_Eq0ddA_VaQcvQ",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/pmivKUCTX0CmbHJfPuQw2A",
+  "Created": "2026-05-29T17:06:21.4093041Z",
+  "Updated": "2026-05-29T17:09:03.6946122Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Chrome Search  LinkedIn",
+  "Type": "Screen",
+  "Id": "T1LzhZ1_a0K5uSEreKz0bQ",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/T1LzhZ1_a0K5uSEreKz0bQ",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/umHBsTnSkE2pPVwG8Nauog",
+  "Created": "2026-05-29T12:41:19.2364111Z",
+  "Updated": "2026-05-29T12:53:25.5316753Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

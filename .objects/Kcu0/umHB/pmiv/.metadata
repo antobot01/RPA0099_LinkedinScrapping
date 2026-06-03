@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Skills",
+  "Type": "Screen",
+  "Id": "pmivKUCTX0CmbHJfPuQw2A",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/pmivKUCTX0CmbHJfPuQw2A",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/umHBsTnSkE2pPVwG8Nauog",
+  "Created": "2026-05-29T13:46:25.8300408Z",
+  "Updated": "2026-05-29T14:03:28.9243585Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

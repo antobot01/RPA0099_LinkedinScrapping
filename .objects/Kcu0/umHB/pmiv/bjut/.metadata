@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Btn - Tools and Technologies (Selected)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bjutM4cwMEidcx7udL0MYg",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/bjutM4cwMEidcx7udL0MYg",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/pmivKUCTX0CmbHJfPuQw2A",
+  "Created": "2026-05-29T13:50:07.2939912Z",
+  "Updated": "2026-05-29T14:13:27.5765578Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

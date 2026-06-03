@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Btn - All",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "-2989zRoY0uL0SMmAPvDZg",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/-2989zRoY0uL0SMmAPvDZg",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/pmivKUCTX0CmbHJfPuQw2A",
+  "Created": "2026-05-31T22:25:14.9734698Z",
+  "Updated": "2026-05-31T22:26:56.5376493Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

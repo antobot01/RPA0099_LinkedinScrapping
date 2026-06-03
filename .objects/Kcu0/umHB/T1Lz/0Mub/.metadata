@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Input - Search Button",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "0MubcGOlb0Gh79JLIxaMeA",
+  "Reference": "fZlih3Zxdk27-SOCI9ByXQ/0MubcGOlb0Gh79JLIxaMeA",
+  "ParentRef": "fZlih3Zxdk27-SOCI9ByXQ/T1LzhZ1_a0K5uSEreKz0bQ",
+  "Created": "2026-05-31T21:58:23.1093585Z",
+  "Updated": "2026-05-31T21:59:14.5963695Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
